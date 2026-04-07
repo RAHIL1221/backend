@@ -10,7 +10,7 @@ const port = process.env.PORT || 5000;
 
 // Middleware
 app.use(cors({
-  origin: "*"
+  origin: "https://frontend-pi-two-61.vercel.app"
 }));
 app.use(express.json());
 app.use('/uploads', express.static('uploads'));
